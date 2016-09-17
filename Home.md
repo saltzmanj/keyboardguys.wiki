@@ -10,5 +10,8 @@ The purpose of this project is to build a system that can read printed sheet mus
 
 [Jason Singh (@MrBitSage)](https://github.com/MrBitSage)
 
-## Documentation
+## Pages on this Wiki
+
 [Formal Project Proposal](https://github.com/saltzmanj/keyboardguys/wiki/Project-Proposal)
+
+[Documents we found helpful](https://github.com/saltzmanj/keyboardguys/wiki/Interesting-Links)
