@@ -1,4 +1,4 @@
-## Project Description
+## Capstone Fall 2016: The Keyboard Guys
 
 The purpose of this project is to build a system that can read printed sheet music and indicate notes on a keyboard. It is being completed as part of ECE 4440/4991: MDE Capstone Design at the University of Virginia School of Engineering and Applied Sciences in Charlottesville, VA. 
 
