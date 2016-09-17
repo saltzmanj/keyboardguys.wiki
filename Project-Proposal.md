@@ -1,10 +1,13 @@
-# Keyboard Guys: Project Proposal
+# **Keyboard Guys: Project Proposal**
 
-[Avery Lieu](https://github.com/arlieu)
+Updated 17 September 2016 by [@saltzmanj](https://github.com/saltzmanj)
 
-[Jake Saltzman](https://github.com/saltzmanj)
+## Team Members
+[Avery Lieu (@arlieu)](https://github.com/arlieu)
 
-[Jason Singh](https://github.com/MrBitSage)
+[Jake Saltzman (@saltzmanj)](https://github.com/saltzmanj)
+
+[Jason Singh (@MrBitSage)](https://github.com/MrBitSage)
 
 ## Abstract 
 
@@ -75,6 +78,7 @@ Meanwhile, Avery will be working on implementing said note recognition. He will 
 Lastly, we will all need to work together to synthesize the individual systems into a single working product. This will involve us acquiring the keyboard we will be using, installing the customizations, interfacing with each other’s components and debugging the final machine. We anticipate that there will be many things we will be surprised by so we have set an early date for when each of our parts need to be completed and synthesis needs to start. Details on each of the tasks and approximate due dates can be seen in the Gantt chart below.
 
 ![](https://github.com/saltzmanj/keyboardguys/blob/master/www/proposal_gantt.png)
+
 _Figure 4: Gantt Chart showing major tasks and their anticipated timelines._
 
 ## Expectations
