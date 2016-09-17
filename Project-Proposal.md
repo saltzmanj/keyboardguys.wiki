@@ -86,6 +86,7 @@ _Figure 4: Gantt Chart showing major tasks and their anticipated timelines._
 We expect that by the end of the semester we will have a system that is functional enough to actually be useful. We want to deliver a fully functioning keyboard that can, at the least, read some sort of printed notes, translate them to the keys that need to be played, and properly light up the appropriate keys at the right time. However, we realize that this is a sophisticated machine vision task that has occupied researchers for years [3]. We think that having a simple recognition system that indicates quarter-notes on the C major scale at 120 bpm with >80% accuracy would merit a grade of “A”. Although this leaves quite a bit to be desired by the end user, it provides a very good foundation for future work. If we can accomplish this and still have time left over, any functional additional features such as adding multiple keys, recognizing accidentals, understanding duration, etc, would merit an A+.
 
 ![](https://github.com/saltzmanj/keyboardguys/blob/master/www/grade_table.PNG)
+
 _Table 1: Grades and associated outcomes_
 
 ## References
